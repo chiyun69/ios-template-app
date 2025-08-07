@@ -1,0 +1,32 @@
+{
+  "name": "template-feature",
+  "version": "1.0.0",
+  "summary": "A daily quote feature module",
+  "description": "A feature module that provides daily quote functionality with clean architecture",
+  "homepage": "https://github.com/example/template-feature",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Author": "author@example.com"
+  },
+  "platforms": {
+    "ios": "15.0"
+  },
+  "swift_versions": "5.0",
+  "source": {
+    "path": "."
+  },
+  "source_files": "template-feature/**/*.{swift,h,m}",
+  "resource_bundles": {
+    "template-feature": [
+      "template-feature/Resources/**/*"
+    ]
+  },
+  "frameworks": [
+    "SwiftUI",
+    "Foundation"
+  ],
+  "swift_version": "5.0"
+}

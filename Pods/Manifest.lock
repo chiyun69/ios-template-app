@@ -1,0 +1,16 @@
+PODS:
+  - template-feature (1.0.0)
+
+DEPENDENCIES:
+  - template-feature (from `../template-feature`)
+
+EXTERNAL SOURCES:
+  template-feature:
+    :path: "../template-feature"
+
+SPEC CHECKSUMS:
+  template-feature: 32ef4859131043adeb32613f6b4e3b3d2ee7a822
+
+PODFILE CHECKSUM: 40c9950884bee8a348a4a036556ad95ea025cf24
+
+COCOAPODS: 1.16.2

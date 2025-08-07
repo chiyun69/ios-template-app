@@ -1,0 +1,6 @@
+framework module template_feature {
+  umbrella header "template-feature-umbrella.h"
+
+  export *
+  module * { export * }
+}

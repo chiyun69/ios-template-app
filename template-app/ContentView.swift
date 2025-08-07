@@ -6,16 +6,13 @@
 //
 
 import SwiftUI
+import template_feature
 
 struct ContentView: View {
+    private let quoteModule = QuoteModuleBuilder()
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        quoteModule.makeQuoteScreen()
     }
 }
 
